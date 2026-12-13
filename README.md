@@ -9,7 +9,7 @@ I'm currently learning JavaScript, PHP, Laravel, Python, and Java. Building proj
 
 <p align="center"><img src="./assets/rainy-day-quest.gif" alt="Animated pixel-art rain game: a smiling lavender cloud drifts above a rainy mountain scene while an adventurer waits under a golden umbrella." width="720" /></p>
 
-<p align="center"><sub><em>Quest: Rainbow Valley · Looping pixel-art rain scene</em></sub></p>
+
 
 ---
 
