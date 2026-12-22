@@ -1,0 +1,42 @@
+name: Generate Contribution Graph
+
+on:
+  schedule:
+    # Runs daily at 00:00 UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: generate-contribution-graph
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    name: Build Dark & Light Contribution SVGs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate animated contribution graph SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Wykernz
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F7DC9F&color_dots=#161B22,#1C2D42,#264D73,#3878B5,#58A6FF
+            dist/github-snake-light.svg?palette=github-light&color_snake=#9A6700&color_dots=#EBEDF0,#C8E1FF,#79B8FF,#2188FF,#0969DA
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish generated assets to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

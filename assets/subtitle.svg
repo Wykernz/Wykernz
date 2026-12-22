@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="44" viewBox="0 0 900 44" fill="none" role="img" aria-label="Specializations: Full-Stack Architecture, AI and Geospatial Information Systems, Procedural Game Engineering and Real-Time Simulations">
+  <title>Engineering Specializations — Renz General (@Wykernz)</title>
+  <defs>
+    <clipPath id="typing-viewport">
+      <rect x="216" y="6" width="474" height="32"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    }
+
+    /* 6s per specialization: smooth 51-step type, hold, smooth 51-step clear, brief covered pause */
+    @keyframes typeCurtain {
+      0% {
+        transform: translateX(0px);
+        animation-timing-function: steps(51, end);
+      }
+      36% {
+        transform: translateX(466px);
+        animation-timing-function: step-end;
+      }
+      76% {
+        transform: translateX(466px);
+        animation-timing-function: steps(51, end);
+      }
+      94% {
+        transform: translateX(0px);
+        animation-timing-function: step-end;
+      }
+      100% {
+        transform: translateX(0px);
+      }
+    }
+
+    @keyframes caretBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.15; }
+    }
+
+    /* 18s total loop — phrase swaps happen strictly during the covered pause (5.85s, 11.84s, 17.84s) */
+    @keyframes showFirst {
+      0%, 32.49% { opacity: 1; }
+      32.5%, 100% { opacity: 0; }
+    }
+
+    @keyframes showSecond {
+      0%, 32.49% { opacity: 0; }
+      32.5%, 65.79% { opacity: 1; }
+      65.8%, 100% { opacity: 0; }
+    }
+
+    @keyframes showThird {
+      0%, 65.79% { opacity: 0; }
+      65.8%, 99.09% { opacity: 1; }
+      99.1%, 100% { opacity: 0; }
+    }
+
+    @keyframes dotFirst {
+      0%, 32.49% { fill: #F7DC9F; opacity: 1; }
+      32.5%, 100% { fill: #30363D; opacity: 0.7; }
+    }
+
+    @keyframes dotSecond {
+      0%, 32.49% { fill: #30363D; opacity: 0.7; }
+      32.5%, 65.79% { fill: #58A6FF; opacity: 1; }
+      65.8%, 100% { fill: #30363D; opacity: 0.7; }
+    }
+
+    @keyframes dotThird {
+      0%, 65.79% { fill: #30363D; opacity: 0.7; }
+      65.8%, 99.09% { fill: #F7DC9F; opacity: 1; }
+      99.1%, 100% { fill: #30363D; opacity: 0.7; }
+    }
+
+    .curtain { animation: typeCurtain 6s infinite; }
+    .caret { animation: caretBlink 0.9s step-end infinite; }
+
+    .phrase-1 { animation: showFirst 18s step-end infinite; }
+    .phrase-2 { animation: showSecond 18s step-end infinite; }
+    .phrase-3 { animation: showThird 18s step-end infinite; }
+
+    .ind-1 { animation: dotFirst 18s step-end infinite; }
+    .ind-2 { animation: dotSecond 18s step-end infinite; }
+    .ind-3 { animation: dotThird 18s step-end infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .curtain { display: none; }
+      .phrase-1 { animation: none; opacity: 1; }
+      .phrase-2, .phrase-3 { animation: none; opacity: 0; }
+      .ind-1 { animation: none; fill: #F7DC9F; opacity: 1; }
+      .ind-2, .ind-3 { animation: none; fill: #30363D; opacity: 0.7; }
+    }
+  </style>
+
+  <!-- Architectural Status Pill -->
+  <rect x="172" y="4" width="556" height="36" rx="8" fill="#11161F" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Prompt Prefix -->
+  <text x="191" y="26.5" class="mono" font-size="13" font-weight="700" fill="#F7DC9F">//</text>
+
+  <!-- Clipped Typing Viewport (Static ClipPath for Full Safari/Chrome/Firefox Compatibility) -->
+  <g clip-path="url(#typing-viewport)">
+    <text class="mono phrase-1" x="218" y="26.5" font-size="13.8" font-weight="500" fill="#E6EDF3" textLength="464" lengthAdjust="spacing">Full-Stack Architecture · Laravel, Node.js &amp; Python</text>
+    <text class="mono phrase-2" x="218" y="26.5" font-size="13.8" font-weight="500" fill="#E6EDF3" textLength="464" lengthAdjust="spacing">AI Workflows &amp; Geospatial Information Systems (GIS)</text>
+    <text class="mono phrase-3" x="218" y="26.5" font-size="13.8" font-weight="500" fill="#E6EDF3" textLength="464" lengthAdjust="spacing">Procedural Game Engineering &amp; Real-Time Simulations</text>
+
+    <!-- Synchronized Cover Curtain + Precision Caret -->
+    <g class="curtain">
+      <rect x="218" y="6" width="474" height="32" fill="#11161F"/>
+      <rect class="caret" x="218" y="13" width="2.2" height="18" rx="1" fill="#F7DC9F"/>
+    </g>
+  </g>
+
+  <!-- Subtle Phase Indicator Dots -->
+  <circle class="ind-1" cx="700" cy="22" r="1.8" fill="#F7DC9F"/>
+  <circle class="ind-2" cx="707" cy="22" r="1.8" fill="#30363D"/>
+  <circle class="ind-3" cx="714" cy="22" r="1.8" fill="#30363D"/>
+</svg>

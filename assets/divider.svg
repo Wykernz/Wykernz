@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="line-grad" x1="40" y1="0" x2="1160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21262D" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#21262D" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#30363D" stop-opacity="1"/>
+      <stop offset="84%" stop-color="#21262D" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#21262D" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulse-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#58A6FF" stop-opacity="0.55"/>
+      <stop offset="58%" stop-color="#F7DC9F" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F7DC9F" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Transparent Center Cutout so Divider Floats Cleanly on Any Dark Variant -->
+    <mask id="beam-mask">
+      <rect x="40" y="10" width="1120" height="4" fill="#FFFFFF"/>
+      <rect x="576" y="8" width="48" height="8" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <style>
+    @keyframes beamSweep {
+      0%, 10% { transform: translateX(0px); opacity: 0; }
+      20% { opacity: 1; }
+      80% { opacity: 1; }
+      90%, 100% { transform: translateX(1420px); opacity: 0; }
+    }
+
+    @keyframes nodeGlow {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    .beam {
+      animation: beamSweep 6.8s ease-in-out infinite;
+    }
+
+    .center-node {
+      animation: nodeGlow 4.2s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .beam, .center-node { animation: none !important; }
+      .beam { opacity: 0; }
+      .center-node { opacity: 0.85; }
+    }
+  </style>
+
+  <!-- Split Architectural Hairlines Framing Transparent Center Anchor -->
+  <line x1="40" y1="12" x2="576" y2="12" stroke="url(#line-grad)" stroke-width="1"/>
+  <line x1="624" y1="12" x2="1160" y2="12" stroke="url(#line-grad)" stroke-width="1"/>
+
+  <!-- Subtle Animated Luminous Pulse -->
+  <g mask="url(#beam-mask)">
+    <rect class="beam" x="-220" y="11.25" width="220" height="1.5" rx="0.75" fill="url(#pulse-grad)"/>
+  </g>
+
+  <!-- Center Geometric Anchor (Fully Transparent Backdrop) -->
+  <circle cx="586" cy="12" r="1.4" fill="#58A6FF" opacity="0.75"/>
+  <polygon class="center-node" points="600,7.5 604.5,12 600,16.5 595.5,12" stroke="#F7DC9F" stroke-width="1.15" fill="none"/>
+  <circle cx="614" cy="12" r="1.4" fill="#58A6FF" opacity="0.75"/>
+</svg>

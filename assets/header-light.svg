@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" fill="none" role="img" aria-label="Renz General (@Wykernz) — Full-Stack Software Engineer and Systems Builder">
+  <title>Renz General (@Wykernz) — Full-Stack Software Engineer &amp; Systems Builder</title>
+  <defs>
+    <!-- Crisp Architectural Light Canvas -->
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FAFBFD"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+
+    <!-- Subtle Ambient Washes -->
+    <radialGradient id="glow-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 70) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#0969DA" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-amber" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 250) rotate(-25) scale(320 180)">
+      <stop offset="0%" stop-color="#9A6700" stop-opacity="0.06"/>
+      <stop offset="60%" stop-color="#9A6700" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#9A6700" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Precision Grid Pattern -->
+    <pattern id="tech-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D0D7DE" stroke-width="0.6" stroke-opacity="0.55"/>
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="76%" cy="50%" r="54%" fx="76%" fy="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect width="1200" height="280" fill="url(#grid-fade)"/>
+    </mask>
+
+    <!-- Accent & Waveform Gradients -->
+    <linearGradient id="accent-rule" x1="64" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6700" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#0969DA" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6700" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D4A72C" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-amber-fill" x1="0" y1="80" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6700" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#9A6700" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-blue-fill" x1="0" y1="115" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wave-amber-stroke" x1="640" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9A6700" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#9A6700" stop-opacity="0.65"/>
+      <stop offset="85%" stop-color="#9A6700" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#9A6700" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="wave-blue-stroke" x1="640" y1="0" x2="1180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969DA" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#0969DA" stop-opacity="0.6"/>
+      <stop offset="85%" stop-color="#0969DA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0969DA" stop-opacity="0.1"/>
+    </linearGradient>
+
+    <linearGradient id="footer-line" x1="64" y1="0" x2="1152" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D0D7DE" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#D8DEE4" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D0D7DE" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <clipPath id="frame-clip">
+      <rect x="1" y="1" width="1198" height="278" rx="11"/>
+    </clipPath>
+
+    <clipPath id="rule-clip">
+      <rect x="64" y="140" width="296" height="4"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, Helvetica, Arial, sans-serif;
+    }
+    .font-mono {
+      font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+    }
+
+    @keyframes fadeUp {
+      0% { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes shimmerSweep {
+      0%, 15% { transform: translateX(-110px); opacity: 0; }
+      30% { opacity: 1; }
+      70% { opacity: 1; }
+      85%, 100% { transform: translateX(320px); opacity: 0; }
+    }
+
+    @keyframes traceForward {
+      0% { stroke-dashoffset: 660; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    @keyframes traceReverse {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 660; }
+    }
+
+    @keyframes orbitBreath {
+      0%, 100% { opacity: 0.18; }
+      50% { opacity: 0.38; }
+    }
+
+    @keyframes haloPulse {
+      0% { transform: scale(1); opacity: 0.6; }
+      70% { transform: scale(2.8); opacity: 0; }
+      100% { transform: scale(2.8); opacity: 0; }
+    }
+
+    @keyframes statusBreath {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+
+    .intro-1 { animation: fadeUp 0.7s ease-out both; }
+    .intro-2 { animation: fadeUp 0.8s ease-out 0.12s both; }
+    .intro-3 { animation: fadeUp 0.8s ease-out 0.24s both; }
+    .intro-4 { animation: fadeUp 0.8s ease-out 0.36s both; }
+
+    .rule-shimmer {
+      animation: shimmerSweep 7.5s ease-in-out infinite;
+    }
+
+    .signal-amber {
+      stroke-dasharray: 84 576;
+      animation: traceForward 7.5s linear infinite;
+    }
+
+    .signal-blue {
+      stroke-dasharray: 68 592;
+      animation: traceReverse 9.5s linear infinite;
+    }
+
+    .contour-1 { animation: orbitBreath 11s ease-in-out infinite; }
+    .contour-2 { animation: orbitBreath 8.5s ease-in-out -3s infinite; }
+    .contour-3 { animation: orbitBreath 7s ease-in-out -1.5s infinite; }
+
+    .halo {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: haloPulse 4.6s cubic-bezier(0.2, 0.7, 0.3, 1) infinite;
+    }
+    .halo-delay-1 { animation-delay: -1.5s; }
+    .halo-delay-2 { animation-delay: -3.1s; }
+
+    .status-dot {
+      animation: statusBreath 3.6s ease-in-out infinite;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+      .halo { opacity: 0.25; }
+    }
+  </style>
+
+  <!-- Base Surface & Frame -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="12" fill="url(#bg-grad)" stroke="#D0D7DE" stroke-width="1"/>
+
+  <g clip-path="url(#frame-clip)">
+    <!-- Soft Ambient Depth -->
+    <rect width="1200" height="280" fill="url(#glow-blue)"/>
+    <rect width="1200" height="280" fill="url(#glow-amber)"/>
+
+    <!-- Masked Architectural Grid -->
+    <rect width="1200" height="280" fill="url(#tech-grid)" mask="url(#grid-mask)"/>
+
+    <!-- Right-Side Geospatial & Signal Telemetry Horizon -->
+    <g opacity="0.95">
+      <line x1="705" y1="138" x2="1160" y2="138" stroke="#8C959F" stroke-width="0.75" stroke-dasharray="2 6" opacity="0.45"/>
+      <line x1="948" y1="42" x2="948" y2="222" stroke="#8C959F" stroke-width="0.75" stroke-dasharray="2 6" opacity="0.4"/>
+
+      <!-- Concentric Geospatial / Procedural Contours -->
+      <g transform="translate(948 138) rotate(-7)">
+        <ellipse class="contour-1" cx="0" cy="0" rx="192" ry="72" stroke="#0969DA" stroke-width="0.9" stroke-dasharray="4 7"/>
+        <ellipse class="contour-2" cx="0" cy="0" rx="132" ry="49" stroke="#9A6700" stroke-width="0.85"/>
+        <ellipse class="contour-3" cx="0" cy="0" rx="72" ry="27" stroke="#0969DA" stroke-width="0.8" stroke-dasharray="2 5"/>
+      </g>
+
+      <!-- Subtle Under-Curve Gradient Fills -->
+      <path d="M 640 176 C 720 176, 750 96, 835 122 C 910 145, 935 76, 1020 112 C 1095 144, 1125 94, 1180 108 L 1180 230 L 640 230 Z" fill="url(#wave-amber-fill)"/>
+      <path d="M 640 198 C 715 162, 775 186, 855 150 C 930 116, 985 174, 1065 138 C 1120 113, 1150 136, 1180 126 L 1180 230 L 640 230 Z" fill="url(#wave-blue-fill)"/>
+
+      <!-- Base Harmonic Traces -->
+      <path d="M 640 176 C 720 176, 750 96, 835 122 C 910 145, 935 76, 1020 112 C 1095 144, 1125 94, 1180 108" stroke="url(#wave-amber-stroke)" stroke-width="1.35" stroke-linecap="round"/>
+      <path d="M 640 198 C 715 162, 775 186, 855 150 C 930 116, 985 174, 1065 138 C 1120 113, 1150 136, 1180 126" stroke="url(#wave-blue-stroke)" stroke-width="1.15" stroke-linecap="round"/>
+
+      <!-- Animated Signal Pulses -->
+      <path class="signal-amber" d="M 640 176 C 720 176, 750 96, 835 122 C 910 145, 935 76, 1020 112 C 1095 144, 1125 94, 1180 108" stroke="#9A6700" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+      <path class="signal-blue" d="M 640 198 C 715 162, 775 186, 855 150 C 930 116, 985 174, 1065 138 C 1120 113, 1150 136, 1180 126" stroke="#0969DA" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+
+      <!-- Precision Nodes Anchored Mathematically on Curve Vertices -->
+      <g>
+        <circle class="halo" cx="835" cy="122" r="4" stroke="#9A6700" stroke-width="1"/>
+        <circle cx="835" cy="122" r="2.8" fill="#9A6700"/>
+
+        <circle class="halo halo-delay-1" cx="1020" cy="112" r="4" stroke="#9A6700" stroke-width="1"/>
+        <circle cx="1020" cy="112" r="2.8" fill="#9A6700"/>
+
+        <circle class="halo halo-delay-2" cx="855" cy="150" r="3.8" stroke="#0969DA" stroke-width="1"/>
+        <circle cx="855" cy="150" r="2.5" fill="#0969DA"/>
+
+        <circle cx="1065" cy="138" r="2.5" fill="#0969DA" opacity="0.9"/>
+      </g>
+    </g>
+
+    <!-- Corner Architectural Registration Marks -->
+    <g stroke="#D0D7DE" stroke-width="1" stroke-linecap="square">
+      <path d="M 18 30 V 18 H 30"/>
+      <path d="M 1170 18 H 1182 V 30"/>
+      <path d="M 18 250 V 262 H 30"/>
+      <path d="M 1170 262 H 1182 V 250"/>
+    </g>
+
+    <!-- Top-Right Telemetry Tag -->
+    <g class="intro-1">
+      <text x="1138" y="48" text-anchor="end" class="font-mono" font-size="10.5" letter-spacing="1.8" fill="#6E7781">SYSTEMS // WEB · AI · GIS · PROCEDURAL</text>
+      <circle class="status-dot" cx="1149" cy="44.5" r="2.8" fill="#9A6700"/>
+    </g>
+
+    <!-- Editorial Identity Block -->
+    <g class="intro-1">
+      <rect x="64" y="55" width="22" height="2" rx="1" fill="#9A6700"/>
+      <text x="96" y="60" class="font-mono" font-size="11" font-weight="600" letter-spacing="2.3" fill="#9A6700">GITHUB.COM/WYKERNZ  ·  ENGINEERING PROFILE</text>
+    </g>
+
+    <g class="intro-2">
+      <text x="64" y="122" class="font-sans" font-size="48" font-weight="700" letter-spacing="-0.9" fill="#1F2328">Renz General</text>
+      <rect x="64" y="141" width="296" height="1.5" rx="0.75" fill="url(#accent-rule)"/>
+      <g clip-path="url(#rule-clip)">
+        <rect class="rule-shimmer" x="64" y="140.5" width="96" height="2.5" rx="1.25" fill="url(#shimmer-grad)"/>
+      </g>
+    </g>
+
+    <g class="intro-3">
+      <text x="64" y="174" class="font-sans" font-size="18.5" font-weight="600" letter-spacing="0.15" fill="#24292F">Full-Stack Software Engineer &amp; Systems Builder</text>
+      <text x="64" y="201" class="font-sans" font-size="13" font-weight="400" letter-spacing="0.1" fill="#57606A">Scalable Web Architecture · AI Workflows · PostGIS Spatial Platforms · Procedural Game Systems</text>
+    </g>
+
+    <!-- Bottom Architectural Metadata Strip -->
+    <g class="intro-4">
+      <line x1="64" y1="229" x2="1152" y2="229" stroke="url(#footer-line)" stroke-width="1"/>
+      <text x="64" y="252" class="font-mono" font-size="10.5" letter-spacing="1.2" fill="#57606A">LARAVEL · NODE.JS · PYTHON   /   POSTGRESQL · POSTGIS · LEAFLET   /   REACT · VUE · EXPO   /   LUAU · ROJO</text>
+      <text x="1152" y="252" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#9A6700">@WYKERNZ</text>
+    </g>
+  </g>
+</svg>
